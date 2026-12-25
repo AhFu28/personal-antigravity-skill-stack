@@ -1,12 +1,12 @@
 # 🚀 Personal Antigravity Skill Stack
 
-![Skills](https://img.shields.io/badge/Active_Skills-118-2ea44f?style=for-the-badge) ![Engine](https://img.shields.io/badge/Engine-Antigravity-6f42c1?style=for-the-badge) ![Workflow](https://img.shields.io/badge/Workflow-Simple_%2B_Auto--Improve-d97706?style=for-the-badge) ![Security](https://img.shields.io/badge/Security-Audited-blue?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Active_Skills-105-2ea44f?style=for-the-badge) ![Engine](https://img.shields.io/badge/Engine-Antigravity-6f42c1?style=for-the-badge) ![Workflow](https://img.shields.io/badge/Workflow-Simple_%2B_Auto--Improve-d97706?style=for-the-badge) ![Security](https://img.shields.io/badge/Security-Audited-blue?style=for-the-badge)
 
 > **What is this?**  
 > Think of **Skills** like **apps on your phone**, but for your AI assistant (**Antigravity**).  
 > Instead of explaining from scratch how to make a PowerPoint deck, clean up messy Excel files, research academic papers, or design a website, you give the AI a **Skill**—a ready-made playbook so it knows how to do the job properly on the first try.
 
-This repository is a clean, synced collection of **118 active skills**—organized by everyday goals and written so anyone can understand what each skill does, even without a coding background.
+This repository is a clean, synced collection of **105 custom active skills** (plus the official `superpowers` plugin)—organized by everyday goals and written so anyone can understand what each skill does, even without a coding background.
 
 ---
 
@@ -48,11 +48,11 @@ You don't need to memorize all 118 skills. Just type natural requests or use the
 
 ---
 
-## 📂 Skill Directory (118 Active Skills)
+## 📂 Skill Directory (105 Active Skills)
 
 Jump to what you need:
-- [1. Simplicity & Minimalism (Ponytail Suite — 6)](#-1-simplicity--minimalism-ponytail-suite--6)
-- [2. Coding, Debugging & AI Engineering (27)](#-2-coding-debugging--ai-engineering-27)
+- [1. Simplicity & Minimalism (Ponytail Suite — 7)](#-1-simplicity--minimalism-ponytail-suite--7)
+- [2. Coding, Debugging & AI Engineering (13)](#-2-coding-debugging--ai-engineering-13)
 - [3. Design, UI, Diagrams & Presentations (16)](#-3-design-ui-diagrams--presentations-16)
 - [4. Documents, Spreadsheets & File Organization (6)](#-4-documents-spreadsheets--file-organization-6)
 - [5. Research, Academic Papers & Writing (11)](#-5-research-academic-papers--writing-11)
@@ -62,7 +62,7 @@ Jump to what you need:
 
 ---
 
-### ✨ 1. Simplicity & Minimalism (Ponytail Suite — 6)
+### ✨ 1. Simplicity & Minimalism (Ponytail Suite — 7)
 *Tools that stop the AI from overcomplicating your project.*
 
 | Skill | What It Does (Plain English) |
@@ -73,41 +73,28 @@ Jump to what you need:
 | **ponytail-debt** | Collects all `ponytail:` shortcut notes into a clean to-do list so nothing gets forgotten. |
 | **ponytail-gain** | Shows a quick scoreboard of how much code, cost, and time Ponytail saves. |
 | **ponytail-help** | Displays a quick cheat-sheet of all Ponytail commands and modes. |
+| **ponytail-task-to-pr** | Guides turning a simple task into a clean, minimal pull request. |
 
 ---
 
-### 💻 2. Coding, Debugging & AI Engineering (27)
-*Build software, fix bugs, test websites, and create new AI tools.*
+### 💻 2. Coding, Debugging & AI Engineering (13)
+*Build software, test websites, and create new AI tools. (Note: core workflows like `brainstorming`, `systematic-debugging`, and `test-driven-development` are now served by the official `superpowers` plugin.)*
 
 | Skill | What It Does (Plain English) |
 | :--- | :--- |
 | **agent-browser** | Lets the AI open a real browser to click buttons, fill forms, and test web apps. |
 | **autoresearch** | Runs an automatic try-test-improve loop until your goal is reached. |
-| **brainstorming** | Helps clarify your idea and requirements before building anything new. |
 | **claude-api** | Guides building and optimizing apps that use the Claude / Anthropic API. |
-| **dispatching-parallel-agents** | Splits independent tasks across multiple AI helpers at the same time. |
 | **dual-axis-skill-reviewer** | Grades the quality and safety of AI skills with a repeatable checklist. |
-| **executing-plans** | Follows a written step-by-step plan with review checkpoints along the way. |
-| **finishing-a-development-branch** | Helps you cleanly wrap up, merge, or clean up a coding branch when work is done. |
 | **karpathy-guidelines** | Keeps the AI focused: surgical edits only, no guesswork, and clear success checks. |
 | **langsmith-fetch** | Pulls LangChain/LangGraph logs from LangSmith to help debug AI agents. |
 | **master-automation-skill** | Runs automated browser tests (Playwright in JavaScript or Python) to catch bugs. |
 | **mcp-builder** | Step-by-step guide to building MCP servers that connect AI to external tools/APIs. |
 | **mission-control** | Launches and coordinates a squad of specialized AI agents working in parallel. |
-| **receiving-code-review** | Helps verify code review feedback carefully instead of blindly accepting changes. |
-| **requesting-code-review** | Checks completed work against requirements before you merge or ship it. |
 | **skill-creator** | Builds new skills from scratch, improves existing ones, and tests their accuracy. |
 | **skill-designer** | Turns structured ideas into complete, well-organized skill folders. |
 | **skill-idea-miner** | Scans past coding sessions to discover repetitive tasks worth turning into skills. |
 | **skill-integration-tester** | Verifies that multi-skill workflows pass data cleanly between steps. |
-| **subagent-driven-development** | Runs independent implementation tasks using background subagents. |
-| **systematic-debugging** | Finds the root cause of a bug methodically before trying random fixes. |
-| **test-driven-development** | Writes automated tests first, then builds the feature to pass them. |
-| **using-git-worktrees** | Creates isolated workspace copies so new features don't break your main code. |
-| **using-superpowers** | Ensures the AI checks for and uses the right skill before answering. |
-| **verification-before-completion** | Requires running real checks and seeing passing output before claiming "it's done." |
-| **writing-plans** | Turns complex requests into clear, step-by-step plans before touching any code. |
-| **writing-skills** | Best practices for authoring, editing, and testing reliable AI skills. |
 
 ---
 
